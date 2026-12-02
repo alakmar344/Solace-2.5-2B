@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+*.pid
+checkpoints/
+data/
+models/
+*.gguf
+*.safetensors
+*.bin
+.env
